@@ -1,0 +1,122 @@
+:root {
+  --color-primary: steelblue;
+  --color-border: #ccc;
+  --color-text-muted: #888;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.card {
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card__flag {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.card__flag img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card__body {
+  padding: 1.5rem;
+}
+
+.card__body h3 {
+  margin-bottom: 1rem;
+  color: var(--color-primary);
+}
+
+.card__body p {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-text-muted);
+}
+
+.fav-btn {
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  margin-top: 8px;
+  color: var(--color-text-muted);
+  transition: color 0.2s, border-color 0.2s;
+  font-weight: 500;
+}
+
+.fav-btn:hover {
+  border-color: #e63946;
+  color: #e63946;
+}
+
+.fav-btn--saved {
+  color: #e63946;
+  border-color: #e63946;
+  background-color: rgba(230, 57, 70, 0.05);
+}
+
+.fav-btn--saved:hover {
+  background-color: rgba(230, 57, 70, 0.1);
+}
+
+.empty-state {
+  text-align: center;
+  margin-top: 4rem;
+  padding: 2rem;
+}
+
+.empty-state p {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  margin-bottom: 1rem;
+}
+
+.empty-state a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--color-primary);
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid var(--color-primary);
+  border-radius: 4px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.empty-state a:hover {
+  background-color: var(--color-primary);
+  color: white;
+}
